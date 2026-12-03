@@ -1,0 +1,30 @@
+//pattern printing 
+// inverted pyramid 
+
+/*
+*********
+ *******
+  *****
+   ***
+    *
+*/
+
+#include <stdio.h>
+int main()
+{
+    int n;
+    scanf("%d", &n);
+    for(int i=n; i>=1;i--)
+    {
+        for(int j=1; j<=n-i;j++)
+        {
+            printf(" ");
+        }
+        for(int s=1;s<=2*i-1; s++)
+        {
+            printf("*");
+        }
+        printf("\n");
+    }
+    return 0;
+}
